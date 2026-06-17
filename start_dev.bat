@@ -1,0 +1,3 @@
+@echo off
+cd /d C:\Users\??\Documents\????
+npx vite --host
